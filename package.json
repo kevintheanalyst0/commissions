@@ -1,0 +1,14 @@
+{
+  "name": "commissions",
+  "version": "0.1.0",
+  "description": "Comisiones claras: commission and bonus per salesperson from sales, returns and written rules, with every number explained, in the browser.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\"",
+    "make-sample": "node tools/make-sample.mjs",
+    "serve": "KIT_SERVE_ROOT=. node kit/tools/serve.mjs 4201",
+    "browser-test": "KIT_SERVE_ROOT=. node kit/tools/browser-test.mjs /app/selftest.html",
+    "shots": "KIT_SERVE_ROOT=. node tools/screenshots.mjs"
+  }
+}

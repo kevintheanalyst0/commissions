@@ -1,0 +1,218 @@
+﻿Fecha,Fecha de la venta,Folio,Sucursal,Vendedor,Categoría,Importe,Motivo
+22/11/2025,17/11/2025,O000006,Morelia Centro,Laura Ramírez Ramírez,Bebidas,559.2,El cliente se arrepintió
+29/11/2025,25/11/2025,O000110,Pátzcuaro,Jorge Aguilar Cruz,Ferretería,152.77,Producto dañado
+29/11/2025,28/11/2025,O000136,Morelia Centro,Elena Medina López,Abarrotes,335.36,Producto dañado
+02/12/2025,20/11/2025,O000045,Morelia Centro,Carlos Hernández Medina,Papelería,2802.11,Producto caducado
+03/12/2025,28/11/2025,O000147,Uruapan,Iván Martínez Ruiz,Abarrotes,405.15,Error en el pedido
+05/12/2025,22/11/2025,O000066,Morelia Centro,Laura Ramírez Ramírez,Papelería,474.48,Producto caducado
+06/12/2025,27/11/2025,O000127,Morelia Centro,Carlos Hernández Medina,Bebidas,1266.33,El cliente se arrepintió
+07/12/2025,29/11/2025,O000152,Morelia Centro,Elena Medina López,Limpieza,223.59,Error en el pedido
+10/12/2025,19/11/2025,O000023,Morelia Centro,Elena Medina López,Abarrotes,482.52,Producto dañado
+12/12/2025,24/11/2025,O000078,Morelia Centro,Elena Medina López,Limpieza,33.28,Producto caducado
+13/12/2025,25/11/2025,O000104,Uruapan,Hugo García Hernández,Abarrotes,165.36,El cliente se arrepintió
+13/12/2025,03/12/2025,O000197,Zamora,Daniela Mendoza Hernández,Papelería,158.16,Producto caducado
+16/12/2025,04/12/2025,O000212,Uruapan,Iván Martínez Ruiz,Abarrotes,686.48,El cliente se arrepintió
+20/12/2025,01/12/2025,O000173,Zamora,Daniela Mendoza Hernández,Ferretería,89.66,Producto caducado
+25/12/2025,23/12/2025,O000443,Morelia Centro,Laura Ramírez Ramírez,Papelería,604.15,El cliente se arrepintió
+28/12/2025,15/12/2025,O000349,Morelia Centro,Elena Medina López,Abarrotes,2231.06,Producto caducado
+28/12/2025,20/12/2025,O000414,Morelia Centro,Laura Ramírez Ramírez,Papelería,1020.1,El cliente se arrepintió
+29/12/2025,10/12/2025,O000285,Morelia Centro,Carlos Hernández Medina,Bebidas,559.43,El cliente se arrepintió
+29/12/2025,12/12/2025,O000315,Morelia Centro,Elena Medina López,Ferretería,991.08,Producto dañado
+31/12/2025,16/12/2025,O000370,Zamora,Daniela Mendoza Hernández,Limpieza,2609.12,Producto dañado
+02/01/2026,12/12/2025,O000312,Morelia Centro,Laura Ramírez Ramírez,Abarrotes,769.31,Error en el pedido
+04/01/2026,19/12/2025,O000410,Pátzcuaro,Paola Ruiz Torres,Abarrotes,1457.64,El cliente se arrepintió
+04/01/2026,29/12/2025,O000521,Morelia Centro,Elena Medina López,Ferretería,238.75,El cliente se arrepintió
+04/01/2026,01/01/2026,O000577,Pátzcuaro,Jorge Aguilar Cruz,Abarrotes,882.56,Producto caducado
+07/01/2026,22/12/2025,O000440,Pátzcuaro,Ana Guzmán Romero,Bebidas,778.86,El cliente se arrepintió
+07/01/2026,24/12/2025,O000468,Pátzcuaro,Jorge Aguilar Cruz,Bebidas,265.93,Producto dañado
+10/01/2026,08/01/2026,O000649,Pátzcuaro,Ana Guzmán Romero,Abarrotes,1287.15,Producto dañado
+12/01/2026,22/12/2025,O000430,Morelia Centro,Laura Ramírez Ramírez,Abarrotes,404.9,Error en el pedido
+12/01/2026,07/01/2026,O000626,Morelia Centro,Carlos Hernández Medina,Papelería,288.83,Producto caducado
+17/01/2026,16/01/2026,O000711,Morelia Centro,Elena Medina López,Limpieza,509.25,Producto caducado
+19/01/2026,14/01/2026,O000693,Morelia Centro,Laura Ramírez Ramírez,Papelería,165.94,Producto dañado
+20/01/2026,01/01/2026,O000565,Morelia Centro,Elena Medina López,Bebidas,872.35,Producto dañado
+21/01/2026,03/01/2026,O000596,Zamora,Iván Cruz Ramírez,Bebidas,155.3,Producto caducado
+21/01/2026,09/01/2026,O000651,Morelia Centro,Elena Medina López,Ferretería,153.52,El cliente se arrepintió
+26/01/2026,23/01/2026,O000779,Morelia Centro,Laura Ramírez Ramírez,Bebidas,1306.63,Producto dañado
+26/01/2026,23/01/2026,O000782,Morelia Centro,Laura Ramírez Ramírez,Limpieza,343.74,Producto caducado
+01/02/2026,29/01/2026,O000841,Morelia Centro,Laura Ramírez Ramírez,Papelería,1089.97,Producto dañado
+09/02/2026,20/01/2026,O000754,Morelia Centro,Laura Ramírez Ramírez,Bebidas,1081.5,Error en el pedido
+12/02/2026,06/02/2026,O000919,Morelia Centro,Laura Ramírez Ramírez,Abarrotes,1099.57,El cliente se arrepintió
+15/02/2026,06/02/2026,O000924,Uruapan,Iván Martínez Ruiz,Limpieza,447.67,El cliente se arrepintió
+16/02/2026,11/02/2026,O000981,Zamora,Daniela Mendoza Hernández,Bebidas,253.13,Producto caducado
+16/02/2026,12/02/2026,O000990,Zamora,Daniela Mendoza Hernández,Bebidas,258.9,Producto caducado
+17/02/2026,01/02/2026,O000866,Zamora,Iván Cruz Ramírez,Bebidas,211.6,El cliente se arrepintió
+18/02/2026,28/01/2026,O000833,Uruapan,Hugo García Hernández,Bebidas,1117.8,Error en el pedido
+22/02/2026,21/02/2026,O001092,Morelia Centro,Carlos Hernández Medina,Papelería,82.97,Error en el pedido
+23/02/2026,13/02/2026,O001001,Morelia Centro,Elena Medina López,Ferretería,492.26,Producto dañado
+24/02/2026,12/02/2026,O000987,Zamora,Iván Cruz Ramírez,Ferretería,226.32,Producto caducado
+24/02/2026,18/02/2026,O001047,Morelia Centro,Elena Medina López,Papelería,959.31,Error en el pedido
+25/02/2026,12/02/2026,O000987,Zamora,Iván Cruz Ramírez,Bebidas,126.96,El cliente se arrepintió
+25/02/2026,13/02/2026,O001008,Pátzcuaro,Paola Ruiz Torres,Papelería,348.57,El cliente se arrepintió
+27/02/2026,07/02/2026,O000936,Uruapan,María Sánchez Ramírez,Papelería,364.35,Producto dañado
+27/02/2026,25/02/2026,O001130,Morelia Centro,Elena Medina López,Bebidas,1105.51,Error en el pedido
+01/03/2026,24/02/2026,O001115,Morelia Centro,Elena Medina López,Ferretería,401.06,Error en el pedido
+03/03/2026,10/02/2026,O000966,Zamora,Iván Sánchez Aguilar,Limpieza,1710.87,El cliente se arrepintió
+03/03/2026,16/02/2026,O001031,Zamora,Daniela Mendoza Hernández,Ferretería,984.52,Error en el pedido
+04/03/2026,02/03/2026,O001170,Morelia Centro,Carlos Hernández Medina,Abarrotes,429.05,Producto dañado
+06/03/2026,14/02/2026,O001018,Zamora,Iván Sánchez Aguilar,Bebidas,807.56,Producto caducado
+08/03/2026,03/03/2026,O001181,Uruapan,Iván Martínez Ruiz,Ferretería,56.58,Producto caducado
+08/03/2026,04/03/2026,O001191,Morelia Centro,Carlos Hernández Medina,Bebidas,1203.01,Producto dañado
+09/03/2026,16/02/2026,O001028,Morelia Centro,Carlos Hernández Medina,Ferretería,44.28,Producto caducado
+10/03/2026,04/03/2026,O001188,Morelia Centro,Carlos Hernández Medina,Bebidas,1004.25,El cliente se arrepintió
+12/03/2026,07/03/2026,O001233,Pátzcuaro,Paola Ruiz Torres,Papelería,72.87,El cliente se arrepintió
+16/03/2026,24/02/2026,O001116,Morelia Centro,Elena Medina López,Abarrotes,1895.61,Producto dañado
+16/03/2026,13/03/2026,O001289,Pátzcuaro,Paola Ruiz Torres,Bebidas,1310.39,Error en el pedido
+20/03/2026,17/03/2026,O001327,Uruapan,Hugo García Hernández,Abarrotes,314.16,Producto dañado
+22/03/2026,11/03/2026,O001264,Zamora,Daniela Mendoza Hernández,Bebidas,899.46,Producto caducado
+22/03/2026,21/03/2026,O001369,Morelia Centro,Elena Medina López,Bebidas,1170.78,Producto caducado
+24/03/2026,12/03/2026,O001274,Uruapan,Iván Martínez Ruiz,Abarrotes,410.6,Producto dañado
+24/03/2026,14/03/2026,O001302,Pátzcuaro,Jorge Aguilar Cruz,Papelería,479.66,El cliente se arrepintió
+24/03/2026,20/03/2026,O001363,Uruapan,Iván Martínez Ruiz,Abarrotes,1372.96,Producto caducado
+28/03/2026,26/03/2026,O001425,Morelia Centro,Laura Ramírez Ramírez,Bebidas,1472.8,Error en el pedido
+29/03/2026,26/03/2026,O001427,Uruapan,María Sánchez Ramírez,Abarrotes,251.52,Producto caducado
+30/03/2026,10/03/2026,O001249,Morelia Centro,Carlos Hernández Medina,Limpieza,87.59,Producto dañado
+30/03/2026,24/03/2026,O001395,Morelia Centro,Elena Medina López,Limpieza,507,El cliente se arrepintió
+30/03/2026,27/03/2026,O001436,Morelia Centro,Elena Medina López,Limpieza,45.43,El cliente se arrepintió
+01/04/2026,26/03/2026,O001423,Morelia Centro,Laura Ramírez Ramírez,Abarrotes,1008.02,Producto dañado
+05/04/2026,31/03/2026,O001477,Uruapan,Iván Martínez Ruiz,Papelería,19.09,Error en el pedido
+07/04/2026,30/03/2026,O001469,Zamora,Daniela Mendoza Hernández,Limpieza,288.13,Producto dañado
+10/04/2026,04/04/2026,O001537,Pátzcuaro,Paola Ruiz Torres,Ferretería,1230.65,Error en el pedido
+11/04/2026,05/04/2026,O001541,Uruapan,Iván Martínez Ruiz,Limpieza,340.32,Producto caducado
+12/04/2026,02/04/2026,O001507,Pátzcuaro,Ana Guzmán Romero,Bebidas,2393.69,Error en el pedido
+14/04/2026,10/04/2026,O001617,Pátzcuaro,Jorge Aguilar Cruz,Limpieza,612.5,Producto caducado
+16/04/2026,14/04/2026,O001647,Zamora,Daniela Mendoza Hernández,Papelería,100.5,El cliente se arrepintió
+19/04/2026,08/04/2026,O001581,Uruapan,Hugo García Hernández,Bebidas,351.23,Producto caducado
+20/04/2026,11/04/2026,O001623,Uruapan,Iván Martínez Ruiz,Ferretería,401.06,Producto caducado
+21/04/2026,06/04/2026,O001542,Morelia Centro,Laura Ramírez Ramírez,Limpieza,33.8,Error en el pedido
+23/04/2026,10/04/2026,O001612,Zamora,Iván Sánchez Aguilar,Papelería,271.84,Producto dañado
+26/04/2026,16/04/2026,O001668,Morelia Centro,Carlos Hernández Medina,Papelería,16.14,Producto dañado
+26/04/2026,16/04/2026,O001680,Pátzcuaro,Jorge Aguilar Cruz,Bebidas,877.23,Producto dañado
+26/04/2026,21/04/2026,O001748,Zamora,Daniela Mendoza Hernández,Papelería,1006.98,Error en el pedido
+30/04/2026,14/04/2026,O001655,Pátzcuaro,Paola Ruiz Torres,Limpieza,582.16,Producto caducado
+30/04/2026,21/04/2026,O001752,Zamora,Daniela Mendoza Hernández,Abarrotes,3174.97,Producto dañado
+04/05/2026,18/04/2026,O001713,Pátzcuaro,Paola Ruiz Torres,Papelería,50.97,Producto caducado
+07/05/2026,25/04/2026,O001798,Morelia Centro,Laura Ramírez Ramírez,Limpieza,845,Producto dañado
+10/05/2026,06/05/2026,O001929,Morelia Centro,Elena Medina López,Abarrotes,772.29,El cliente se arrepintió
+14/05/2026,12/05/2026,O001989,Morelia Centro,Carlos Hernández Medina,Bebidas,296.24,El cliente se arrepintió
+15/05/2026,29/04/2026,O001852,Zamora,Daniela Mendoza Hernández,Bebidas,360.5,El cliente se arrepintió
+16/05/2026,25/04/2026,O001795,Morelia Centro,Laura Ramírez Ramírez,Ferretería,1320.46,Error en el pedido
+16/05/2026,11/05/2026,O001980,Uruapan,Iván Martínez Ruiz,Abarrotes,41.92,Producto dañado
+17/05/2026,09/05/2026,O001962,Uruapan,María Sánchez Ramírez,Abarrotes,838.43,Producto dañado
+18/05/2026,02/05/2026,O001886,Morelia Centro,Laura Ramírez Ramírez,Bebidas,1379.36,Producto dañado
+20/05/2026,04/05/2026,O001904,Morelia Centro,Laura Ramírez Ramírez,Bebidas,145.8,El cliente se arrepintió
+20/05/2026,12/05/2026,O001997,Pátzcuaro,Ana Guzmán Romero,Ferretería,108.01,Producto caducado
+26/05/2026,11/05/2026,O001982,Zamora,Iván Cruz Ramírez,Bebidas,690.4,Producto dañado
+27/05/2026,13/05/2026,O002006,Zamora,Daniela Mendoza Hernández,Bebidas,1514.57,El cliente se arrepintió
+28/05/2026,25/05/2026,O002115,Uruapan,Iván Martínez Ruiz,Abarrotes,859.36,El cliente se arrepintió
+29/05/2026,26/05/2026,O002126,Uruapan,María Sánchez Ramírez,Bebidas,1984.24,El cliente se arrepintió
+31/05/2026,14/05/2026,O002024,Uruapan,Hugo García Hernández,Papelería,82.97,El cliente se arrepintió
+31/05/2026,21/05/2026,O002080,Zamora,Daniela Mendoza Hernández,Abarrotes,947.52,Producto caducado
+31/05/2026,22/05/2026,O002084,Morelia Centro,Elena Medina López,Limpieza,156.52,Producto dañado
+01/06/2026,30/05/2026,O002176,Uruapan,María Sánchez Ramírez,Papelería,2070.94,Producto dañado
+02/06/2026,12/05/2026,O001995,Uruapan,Hugo García Hernández,Papelería,125.81,El cliente se arrepintió
+03/06/2026,01/06/2026,O002191,Morelia Centro,Elena Medina López,Limpieza,306.29,El cliente se arrepintió
+04/06/2026,27/05/2026,O002142,Zamora,Iván Sánchez Aguilar,Bebidas,698.36,Error en el pedido
+04/06/2026,02/06/2026,O002201,Morelia Centro,Elena Medina López,Abarrotes,647.84,Error en el pedido
+05/06/2026,21/05/2026,O002076,Uruapan,María Sánchez Ramírez,Limpieza,218.97,Error en el pedido
+08/06/2026,01/06/2026,O002189,Morelia Centro,Laura Ramírez Ramírez,Bebidas,775.03,Producto dañado
+09/06/2026,05/06/2026,O002254,Uruapan,Iván Martínez Ruiz,Papelería,619.68,Producto dañado
+14/06/2026,10/06/2026,O002309,Uruapan,María Sánchez Ramírez,Bebidas,2295.46,El cliente se arrepintió
+16/06/2026,09/06/2026,O002300,Zamora,Iván Sánchez Aguilar,Limpieza,1391.62,Producto caducado
+20/06/2026,01/06/2026,O002193,Uruapan,Iván Martínez Ruiz,Papelería,194.32,Producto dañado
+21/06/2026,16/06/2026,O002366,Morelia Centro,Elena Medina López,Bebidas,1155.68,Producto caducado
+21/06/2026,20/06/2026,O002423,Uruapan,Hugo García Hernández,Papelería,467.13,Producto caducado
+22/06/2026,10/06/2026,O002303,Morelia Centro,Laura Ramírez Ramírez,Abarrotes,910.8,Producto caducado
+23/06/2026,15/06/2026,O002361,Zamora,Iván Sánchez Aguilar,Abarrotes,1667.11,Producto dañado
+24/06/2026,18/06/2026,O002391,Uruapan,Iván Martínez Ruiz,Papelería,927.01,Producto caducado
+25/06/2026,14/06/2026,O002354,Morelia Centro,Laura Ramírez Ramírez,Abarrotes,1181.42,El cliente se arrepintió
+26/06/2026,19/06/2026,O002415,Zamora,Daniela Mendoza Hernández,Bebidas,2887.24,Error en el pedido
+28/06/2026,11/06/2026,O002325,Uruapan,Iván Martínez Ruiz,Ferretería,660.72,Producto dañado
+28/06/2026,24/06/2026,O002465,Uruapan,Hugo García Hernández,Bebidas,795.25,Error en el pedido
+29/06/2026,12/06/2026,O002339,Zamora,Daniela Mendoza Hernández,Ferretería,2722.6,El cliente se arrepintió
+30/06/2026,24/06/2026,O002457,Morelia Centro,Carlos Hernández Medina,Limpieza,1252.16,Producto dañado
+01/07/2026,23/06/2026,O002450,Morelia Centro,Carlos Hernández Medina,Papelería,267.19,Producto caducado
+03/07/2026,20/06/2026,O002425,Uruapan,María Sánchez Ramírez,Papelería,1153.81,El cliente se arrepintió
+04/07/2026,25/06/2026,O002480,Morelia Centro,Elena Medina López,Bebidas,1409.4,Producto dañado
+06/07/2026,19/06/2026,O002401,Morelia Centro,Elena Medina López,Bebidas,282.85,Error en el pedido
+08/07/2026,19/06/2026,O002402,Morelia Centro,Elena Medina López,Abarrotes,1159.2,Producto dañado
+08/07/2026,27/06/2026,O002510,Morelia Centro,Laura Ramírez Ramírez,Bebidas,153.75,Producto dañado
+08/07/2026,04/07/2026,O002592,Uruapan,Iván Martínez Ruiz,Ferretería,544.52,Error en el pedido
+08/07/2026,06/07/2026,O002610,Zamora,Daniela Mendoza Hernández,Bebidas,518.56,Error en el pedido
+10/07/2026,30/06/2026,O002533,Morelia Centro,Laura Ramírez Ramírez,Abarrotes,2732.4,Error en el pedido
+15/07/2026,30/06/2026,O002545,Uruapan,María Sánchez Ramírez,Papelería,478.02,Error en el pedido
+20/07/2026,01/07/2026,O002560,Zamora,Iván Cruz Ramírez,Bebidas,1036.84,Producto caducado
+23/07/2026,14/07/2026,O002675,Zamora,Iván Cruz Ramírez,Bebidas,84.64,El cliente se arrepintió
+26/07/2026,23/07/2026,O002767,Pátzcuaro,Jorge Aguilar Cruz,Papelería,270.65,Producto dañado
+27/07/2026,08/07/2026,O002624,Morelia Centro,Elena Medina López,Limpieza,428.96,Producto dañado
+29/07/2026,14/07/2026,O002672,Morelia Centro,Elena Medina López,Abarrotes,530.19,Producto caducado
+31/07/2026,14/07/2026,O002674,Uruapan,Hugo García Hernández,Papelería,322.81,Producto dañado
+31/07/2026,23/07/2026,O002759,Morelia Centro,Laura Ramírez Ramírez,Abarrotes,323.88,Producto dañado
+01/08/2026,28/07/2026,O002812,Pátzcuaro,Ana Guzmán Romero,Limpieza,116.65,El cliente se arrepintió
+09/08/2026,07/08/2026,O002921,Uruapan,Hugo García Hernández,Bebidas,528.02,Producto dañado
+14/08/2026,12/08/2026,O002982,Zamora,Daniela Mendoza Hernández,Limpieza,46.66,El cliente se arrepintió
+15/08/2026,12/08/2026,O002974,Uruapan,María Sánchez Ramírez,Abarrotes,190.38,El cliente se arrepintió
+17/08/2026,30/07/2026,O002829,Pátzcuaro,Ana Guzmán Romero,Ferretería,2973.24,Producto dañado
+18/08/2026,11/08/2026,O002955,Morelia Centro,Elena Medina López,Papelería,1589.16,Producto caducado
+20/08/2026,12/08/2026,O002976,Uruapan,Hugo García Hernández,Ferretería,627.68,Error en el pedido
+20/08/2026,14/08/2026,O003009,Morelia Centro,Elena Medina López,Bebidas,46.59,Producto dañado
+20/08/2026,16/08/2026,O003040,Zamora,Iván Cruz Ramírez,Papelería,887.28,Producto caducado
+22/08/2026,12/08/2026,O002971,Uruapan,María Sánchez Ramírez,Limpieza,1527.72,Producto caducado
+23/08/2026,06/08/2026,O002903,Morelia Centro,Carlos Hernández Medina,Abarrotes,1318.18,El cliente se arrepintió
+25/08/2026,24/08/2026,O003137,Morelia Centro,Elena Medina López,Bebidas,243,Producto dañado
+26/08/2026,05/08/2026,O002887,Morelia Centro,Carlos Hernández Medina,Abarrotes,888.44,Error en el pedido
+26/08/2026,15/08/2026,O003026,Morelia Centro,Elena Medina López,Papelería,464.76,El cliente se arrepintió
+28/08/2026,17/08/2026,O003043,Morelia Centro,Elena Medina López,Bebidas,381.94,Producto dañado
+30/08/2026,10/08/2026,O002951,Pátzcuaro,Paola Ruiz Torres,Bebidas,416.32,Producto caducado
+01/09/2026,24/08/2026,O003136,Morelia Centro,Laura Ramírez Ramírez,Bebidas,84.64,Producto dañado
+07/09/2026,29/08/2026,O003220,Zamora,Iván Cruz Ramírez,Ferretería,2264.15,El cliente se arrepintió
+07/09/2026,02/09/2026,O003260,Pátzcuaro,Ana Guzmán Romero,Papelería,385.37,Producto caducado
+09/09/2026,25/08/2026,O003164,Zamora,Daniela Mendoza Hernández,Abarrotes,559.62,El cliente se arrepintió
+09/09/2026,28/08/2026,O003201,Uruapan,Iván Martínez Ruiz,Bebidas,607.84,Producto dañado
+10/09/2026,31/08/2026,O003232,Pátzcuaro,Jorge Aguilar Cruz,Papelería,332.73,Producto dañado
+11/09/2026,24/08/2026,O003140,Morelia Centro,Elena Medina López,Ferretería,254.61,Producto caducado
+11/09/2026,28/08/2026,O003192,Morelia Centro,Laura Ramírez Ramírez,Ferretería,519.09,Error en el pedido
+14/09/2026,31/08/2026,O003230,Zamora,Iván Cruz Ramírez,Bebidas,1420.2,El cliente se arrepintió
+14/09/2026,09/09/2026,O003341,Zamora,Iván Sánchez Aguilar,Limpieza,1527.72,Error en el pedido
+19/09/2026,04/09/2026,O003278,Morelia Centro,Carlos Hernández Medina,Papelería,2103.53,Producto dañado
+19/09/2026,15/09/2026,O003402,Uruapan,María Sánchez Ramírez,Limpieza,367.68,Error en el pedido
+19/09/2026,17/09/2026,O003424,Uruapan,Hugo García Hernández,Bebidas,631.2,Producto dañado
+21/09/2026,14/09/2026,O003391,Zamora,Iván Sánchez Aguilar,Abarrotes,1793.43,Producto dañado
+22/09/2026,03/09/2026,O003264,Morelia Centro,Elena Medina López,Bebidas,826.2,Error en el pedido
+22/09/2026,09/09/2026,O003343,Pátzcuaro,Ana Guzmán Romero,Papelería,388.64,Error en el pedido
+27/09/2026,24/09/2026,O003500,Morelia Centro,Laura Ramírez Ramírez,Ferretería,613.47,Producto caducado
+27/09/2026,26/09/2026,O003534,Uruapan,Hugo García Hernández,Papelería,259.17,Producto dañado
+28/09/2026,18/09/2026,O003435,Morelia Centro,Elena Medina López,Papelería,1669.94,Producto caducado
+30/09/2026,29/09/2026,O003556,Uruapan,Iván Martínez Ruiz,Abarrotes,945.6,El cliente se arrepintió
+01/10/2026,18/09/2026,O003447,Pátzcuaro,Paola Ruiz Torres,Bebidas,1526.09,El cliente se arrepintió
+01/10/2026,23/09/2026,O003491,Zamora,Daniela Mendoza Hernández,Limpieza,922,Producto dañado
+05/10/2026,17/09/2026,O003432,Pátzcuaro,Ana Guzmán Romero,Papelería,630.07,Error en el pedido
+07/10/2026,29/09/2026,O003551,Morelia Centro,Elena Medina López,Limpieza,491.16,Error en el pedido
+09/10/2026,21/09/2026,O003466,Morelia Centro,Elena Medina López,Bebidas,1732.27,Producto dañado
+09/10/2026,28/09/2026,O003541,Morelia Centro,Carlos Hernández Medina,Bebidas,496.96,Error en el pedido
+11/10/2026,10/10/2026,O003663,Morelia Centro,Elena Medina López,Abarrotes,63.04,Producto dañado
+12/10/2026,10/10/2026,O003659,Morelia Centro,Elena Medina López,Papelería,70.35,Producto dañado
+13/10/2026,28/09/2026,O003544,Uruapan,Hugo García Hernández,Limpieza,2155.36,Error en el pedido
+14/10/2026,09/10/2026,O003658,Pátzcuaro,Ana Guzmán Romero,Abarrotes,1669.44,Error en el pedido
+16/10/2026,04/10/2026,O003608,Morelia Centro,Laura Ramírez Ramírez,Abarrotes,487.95,Error en el pedido
+19/10/2026,28/09/2026,O003547,Zamora,Iván Cruz Ramírez,Limpieza,234.2,Producto dañado
+19/10/2026,28/09/2026,O003550,Pátzcuaro,Jorge Aguilar Cruz,Bebidas,629.92,Producto dañado
+20/10/2026,13/10/2026,O003699,Uruapan,Hugo García Hernández,Bebidas,604.1,Producto caducado
+21/10/2026,01/10/2026,O003583,Zamora,Daniela Mendoza Hernández,Papelería,237.86,Error en el pedido
+23/10/2026,20/10/2026,O003780,Zamora,Iván Cruz Ramírez,Abarrotes,721.92,El cliente se arrepintió
+25/10/2026,15/10/2026,O003729,Zamora,Daniela Mendoza Hernández,Ferretería,381.01,Error en el pedido
+25/10/2026,20/10/2026,O003781,Pátzcuaro,Paola Ruiz Torres,Limpieza,1719.06,El cliente se arrepintió
+26/10/2026,06/10/2026,O003621,Morelia Centro,Elena Medina López,Ferretería,471.9,El cliente se arrepintió
+27/10/2026,14/10/2026,O003712,Uruapan,Hugo García Hernández,Papelería,643.85,El cliente se arrepintió
+28/10/2026,08/10/2026,O003642,Morelia Centro,Laura Ramírez Ramírez,Abarrotes,58.91,Error en el pedido
+28/10/2026,14/10/2026,O003713,Uruapan,María Sánchez Ramírez,Abarrotes,1954.24,Producto caducado
+29/10/2026,22/10/2026,O003797,Uruapan,María Sánchez Ramírez,Abarrotes,496.8,El cliente se arrepintió
+30/10/2026,21/10/2026,O003782,Morelia Centro,Carlos Hernández Medina,Papelería,49.28,Producto dañado
+31/10/2026,28/10/2026,O003850,Morelia Centro,Elena Medina López,Abarrotes,1888.76,Producto dañado
+04/11/2026,23/10/2026,O003812,Pátzcuaro,Paola Ruiz Torres,Papelería,70.68,Producto dañado
+06/11/2026,28/10/2026,O003852,Morelia Centro,Elena Medina López,Bebidas,1267.52,Producto dañado
+07/11/2026,27/10/2026,O003845,Zamora,Iván Cruz Ramírez,Abarrotes,1149.68,Error en el pedido
+07/11/2026,02/11/2026,O003926,Uruapan,Iván Martínez Ruiz,Abarrotes,3859.64,Producto caducado
+11/11/2026,21/10/2026,O003783,Morelia Centro,Carlos Hernández Medina,Bebidas,2336.57,Error en el pedido
+13/11/2026,31/10/2026,O003897,Morelia Centro,Carlos Hernández Medina,Ferretería,2312.52,Producto caducado
+13/11/2026,09/11/2026,O004017,Morelia Centro,Elena Medina López,Ferretería,311.19,Producto caducado

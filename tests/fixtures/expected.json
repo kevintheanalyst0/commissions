@@ -1,0 +1,1439 @@
+{
+ "months": {
+  "2025-11": {
+   "Laura Ramírez Ramírez": {
+    "sales": 11449577,
+    "returns": 55920,
+    "net": 11393657,
+    "base": 266828,
+    "tiers": 16968,
+    "bonus": 60000,
+    "total": 343796
+   },
+   "Carlos Hernández Medina": {
+    "sales": 5575835,
+    "returns": 0,
+    "net": 5575835,
+    "base": 123890,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 123890
+   },
+   "Elena Medina López": {
+    "sales": 8740401,
+    "returns": 33536,
+    "net": 8706865,
+    "base": 223744,
+    "tiers": 3534,
+    "bonus": 0,
+    "total": 227278
+   },
+   "Hugo García Hernández": {
+    "sales": 3559468,
+    "returns": 0,
+    "net": 3559468,
+    "base": 87891,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 87891
+   },
+   "Iván Sánchez Aguilar": {
+    "sales": 2848483,
+    "returns": 0,
+    "net": 2848483,
+    "base": 66819,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 66819
+   },
+   "Daniela Mendoza Hernández": {
+    "sales": 4238524,
+    "returns": 0,
+    "net": 4238524,
+    "base": 83579,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 83579
+   },
+   "Iván Cruz Ramírez": {
+    "sales": 1633396,
+    "returns": 0,
+    "net": 1633396,
+    "base": 38009,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 38009
+   },
+   "Jorge Aguilar Cruz": {
+    "sales": 2640005,
+    "returns": 15277,
+    "net": 2624728,
+    "base": 69772,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 69772
+   },
+   "Ana Guzmán Romero": {
+    "sales": 2338009,
+    "returns": 0,
+    "net": 2338009,
+    "base": 57591,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 57591
+   },
+   "María Sánchez Ramírez": {
+    "sales": 4130495,
+    "returns": 0,
+    "net": 4130495,
+    "base": 95377,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 95377
+   },
+   "Iván Martínez Ruiz": {
+    "sales": 5910978,
+    "returns": 0,
+    "net": 5910978,
+    "base": 182141,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 182141
+   },
+   "Paola Ruiz Torres": {
+    "sales": 2109728,
+    "returns": 0,
+    "net": 2109728,
+    "base": 53193,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 53193
+   }
+  },
+  "2025-12": {
+   "Elena Medina López": {
+    "sales": 22874459,
+    "returns": 396153,
+    "net": 22478306,
+    "base": 536037,
+    "tiers": 114783,
+    "bonus": 180000,
+    "total": 830820
+   },
+   "Carlos Hernández Medina": {
+    "sales": 17886424,
+    "returns": 462787,
+    "net": 17423637,
+    "base": 418808,
+    "tiers": 64236,
+    "bonus": 60000,
+    "total": 543044
+   },
+   "Laura Ramírez Ramírez": {
+    "sales": 13675739,
+    "returns": 209873,
+    "net": 13465866,
+    "base": 306718,
+    "tiers": 27329,
+    "bonus": 60000,
+    "total": 394047
+   },
+   "María Sánchez Ramírez": {
+    "sales": 9694407,
+    "returns": 0,
+    "net": 9694407,
+    "base": 228768,
+    "tiers": 8472,
+    "bonus": 0,
+    "total": 237240
+   },
+   "Iván Martínez Ruiz": {
+    "sales": 10887520,
+    "returns": 109163,
+    "net": 10778357,
+    "base": 280222,
+    "tiers": 13892,
+    "bonus": 60000,
+    "total": 354114
+   },
+   "Hugo García Hernández": {
+    "sales": 13827132,
+    "returns": 16536,
+    "net": 13810596,
+    "base": 377824,
+    "tiers": 29053,
+    "bonus": 60000,
+    "total": 466877
+   },
+   "Daniela Mendoza Hernández": {
+    "sales": 11320722,
+    "returns": 285694,
+    "net": 11035028,
+    "base": 275421,
+    "tiers": 15175,
+    "bonus": 60000,
+    "total": 350596
+   },
+   "Iván Cruz Ramírez": {
+    "sales": 6982306,
+    "returns": 0,
+    "net": 6982306,
+    "base": 177440,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 177440
+   },
+   "Ana Guzmán Romero": {
+    "sales": 7792639,
+    "returns": 0,
+    "net": 7792639,
+    "base": 179889,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 179889
+   },
+   "Jorge Aguilar Cruz": {
+    "sales": 6864076,
+    "returns": 0,
+    "net": 6864076,
+    "base": 159827,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 159827
+   },
+   "Paola Ruiz Torres": {
+    "sales": 3781972,
+    "returns": 0,
+    "net": 3781972,
+    "base": 91303,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 91303
+   },
+   "Iván Sánchez Aguilar": {
+    "sales": 7421921,
+    "returns": 0,
+    "net": 7421921,
+    "base": 172178,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 172178
+   }
+  },
+  "2026-01": {
+   "Laura Ramírez Ramírez": {
+    "sales": 16203462,
+    "returns": 299052,
+    "net": 15904410,
+    "base": 366997,
+    "tiers": 49044,
+    "bonus": 60000,
+    "total": 476041
+   },
+   "Elena Medina López": {
+    "sales": 11333407,
+    "returns": 177387,
+    "net": 11156020,
+    "base": 281060,
+    "tiers": 15780,
+    "bonus": 60000,
+    "total": 356840
+   },
+   "Carlos Hernández Medina": {
+    "sales": 12175165,
+    "returns": 28883,
+    "net": 12146282,
+    "base": 320791,
+    "tiers": 20731,
+    "bonus": 60000,
+    "total": 401522
+   },
+   "María Sánchez Ramírez": {
+    "sales": 7293323,
+    "returns": 0,
+    "net": 7293323,
+    "base": 184922,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 184922
+   },
+   "Hugo García Hernández": {
+    "sales": 8138883,
+    "returns": 0,
+    "net": 8138883,
+    "base": 205232,
+    "tiers": 694,
+    "bonus": 0,
+    "total": 205926
+   },
+   "Iván Sánchez Aguilar": {
+    "sales": 5616491,
+    "returns": 0,
+    "net": 5616491,
+    "base": 140603,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 140603
+   },
+   "Iván Cruz Ramírez": {
+    "sales": 5817432,
+    "returns": 15530,
+    "net": 5801902,
+    "base": 131791,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 131791
+   },
+   "Jorge Aguilar Cruz": {
+    "sales": 3119887,
+    "returns": 114849,
+    "net": 3005038,
+    "base": 64912,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 64912
+   },
+   "Paola Ruiz Torres": {
+    "sales": 4475390,
+    "returns": 145764,
+    "net": 4329626,
+    "base": 120845,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 120845
+   },
+   "Iván Martínez Ruiz": {
+    "sales": 11046267,
+    "returns": 0,
+    "net": 11046267,
+    "base": 296944,
+    "tiers": 15231,
+    "bonus": 60000,
+    "total": 372175
+   },
+   "Daniela Mendoza Hernández": {
+    "sales": 7433037,
+    "returns": 0,
+    "net": 7433037,
+    "base": 173841,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 173841
+   },
+   "Ana Guzmán Romero": {
+    "sales": 3681742,
+    "returns": 206601,
+    "net": 3475141,
+    "base": 71002,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 71002
+   }
+  },
+  "2026-02": {
+   "Carlos Hernández Medina": {
+    "sales": 14305667,
+    "returns": 8297,
+    "net": 14297370,
+    "base": 342538,
+    "tiers": 32974,
+    "bonus": 60000,
+    "total": 435512
+   },
+   "Iván Martínez Ruiz": {
+    "sales": 7031299,
+    "returns": 44767,
+    "net": 6986532,
+    "base": 167844,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 167844
+   },
+   "Iván Cruz Ramírez": {
+    "sales": 7354797,
+    "returns": 56488,
+    "net": 7298309,
+    "base": 167162,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 167162
+   },
+   "Jorge Aguilar Cruz": {
+    "sales": 4524006,
+    "returns": 0,
+    "net": 4524006,
+    "base": 125917,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 125917
+   },
+   "Laura Ramírez Ramírez": {
+    "sales": 11215719,
+    "returns": 327104,
+    "net": 10888615,
+    "base": 283927,
+    "tiers": 14443,
+    "bonus": 60000,
+    "total": 358370
+   },
+   "Daniela Mendoza Hernández": {
+    "sales": 8428374,
+    "returns": 51203,
+    "net": 8377171,
+    "base": 214930,
+    "tiers": 1886,
+    "bonus": 0,
+    "total": 216816
+   },
+   "Elena Medina López": {
+    "sales": 12500742,
+    "returns": 255708,
+    "net": 12245034,
+    "base": 321984,
+    "tiers": 21225,
+    "bonus": 60000,
+    "total": 403209
+   },
+   "María Sánchez Ramírez": {
+    "sales": 5207819,
+    "returns": 36435,
+    "net": 5171384,
+    "base": 151407,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 151407
+   },
+   "Hugo García Hernández": {
+    "sales": 8778764,
+    "returns": 111780,
+    "net": 8666984,
+    "base": 221610,
+    "tiers": 3335,
+    "bonus": 0,
+    "total": 224945
+   },
+   "Ana Guzmán Romero": {
+    "sales": 4543797,
+    "returns": 0,
+    "net": 4543797,
+    "base": 129950,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 129950
+   },
+   "Paola Ruiz Torres": {
+    "sales": 3372196,
+    "returns": 34857,
+    "net": 3337339,
+    "base": 81587,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 81587
+   },
+   "Iván Sánchez Aguilar": {
+    "sales": 5648542,
+    "returns": 0,
+    "net": 5648542,
+    "base": 123732,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 123732
+   }
+  },
+  "2026-03": {
+   "Iván Cruz Ramírez": {
+    "sales": 4485570,
+    "returns": 0,
+    "net": 4485570,
+    "base": 123423,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 123423
+   },
+   "Ana Guzmán Romero": {
+    "sales": 4537337,
+    "returns": 0,
+    "net": 4537337,
+    "base": 94504,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 94504
+   },
+   "Carlos Hernández Medina": {
+    "sales": 15669620,
+    "returns": 276818,
+    "net": 15392802,
+    "base": 365235,
+    "tiers": 43928,
+    "bonus": 60000,
+    "total": 469163
+   },
+   "Laura Ramírez Ramírez": {
+    "sales": 13257052,
+    "returns": 147280,
+    "net": 13109772,
+    "base": 340729,
+    "tiers": 25549,
+    "bonus": 60000,
+    "total": 426278
+   },
+   "Elena Medina López": {
+    "sales": 13952275,
+    "returns": 401988,
+    "net": 13550287,
+    "base": 344394,
+    "tiers": 27751,
+    "bonus": 60000,
+    "total": 432145
+   },
+   "Hugo García Hernández": {
+    "sales": 12395324,
+    "returns": 31416,
+    "net": 12363908,
+    "base": 300497,
+    "tiers": 21820,
+    "bonus": 60000,
+    "total": 382317
+   },
+   "Iván Martínez Ruiz": {
+    "sales": 11201403,
+    "returns": 184014,
+    "net": 11017389,
+    "base": 264547,
+    "tiers": 15087,
+    "bonus": 60000,
+    "total": 339634
+   },
+   "Jorge Aguilar Cruz": {
+    "sales": 4818226,
+    "returns": 47966,
+    "net": 4770260,
+    "base": 118431,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 118431
+   },
+   "María Sánchez Ramírez": {
+    "sales": 5154273,
+    "returns": 25152,
+    "net": 5129121,
+    "base": 120960,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 120960
+   },
+   "Daniela Mendoza Hernández": {
+    "sales": 7430572,
+    "returns": 188398,
+    "net": 7242174,
+    "base": 157557,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 157557
+   },
+   "Paola Ruiz Torres": {
+    "sales": 4957894,
+    "returns": 138326,
+    "net": 4819568,
+    "base": 129288,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 129288
+   },
+   "Iván Sánchez Aguilar": {
+    "sales": 5495110,
+    "returns": 251843,
+    "net": 5243267,
+    "base": 127578,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 127578
+   }
+  },
+  "2026-04": {
+   "Carlos Hernández Medina": {
+    "sales": 12783352,
+    "returns": 1614,
+    "net": 12781738,
+    "base": 328578,
+    "tiers": 23909,
+    "bonus": 60000,
+    "total": 412487
+   },
+   "Laura Ramírez Ramírez": {
+    "sales": 24803586,
+    "returns": 104182,
+    "net": 24699404,
+    "base": 603075,
+    "tiers": 136994,
+    "bonus": 180000,
+    "total": 920069
+   },
+   "Elena Medina López": {
+    "sales": 14280857,
+    "returns": 0,
+    "net": 14280857,
+    "base": 340684,
+    "tiers": 32809,
+    "bonus": 60000,
+    "total": 433493
+   },
+   "Hugo García Hernández": {
+    "sales": 10814170,
+    "returns": 35123,
+    "net": 10779047,
+    "base": 279429,
+    "tiers": 13895,
+    "bonus": 60000,
+    "total": 353324
+   },
+   "Iván Martínez Ruiz": {
+    "sales": 11231629,
+    "returns": 76047,
+    "net": 11155582,
+    "base": 267586,
+    "tiers": 15778,
+    "bonus": 60000,
+    "total": 343364
+   },
+   "María Sánchez Ramírez": {
+    "sales": 10820759,
+    "returns": 0,
+    "net": 10820759,
+    "base": 247965,
+    "tiers": 14104,
+    "bonus": 60000,
+    "total": 322069
+   },
+   "Iván Sánchez Aguilar": {
+    "sales": 7766140,
+    "returns": 27184,
+    "net": 7738956,
+    "base": 220996,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 220996
+   },
+   "Daniela Mendoza Hernández": {
+    "sales": 10754965,
+    "returns": 457058,
+    "net": 10297907,
+    "base": 259506,
+    "tiers": 11490,
+    "bonus": 60000,
+    "total": 330996
+   },
+   "Paola Ruiz Torres": {
+    "sales": 6087183,
+    "returns": 181281,
+    "net": 5905902,
+    "base": 134000,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 134000
+   },
+   "Iván Cruz Ramírez": {
+    "sales": 8089850,
+    "returns": 0,
+    "net": 8089850,
+    "base": 206169,
+    "tiers": 449,
+    "bonus": 0,
+    "total": 206618
+   },
+   "Ana Guzmán Romero": {
+    "sales": 5934582,
+    "returns": 239369,
+    "net": 5695213,
+    "base": 145793,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 145793
+   },
+   "Jorge Aguilar Cruz": {
+    "sales": 4453830,
+    "returns": 148973,
+    "net": 4304857,
+    "base": 104635,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 104635
+   }
+  },
+  "2026-05": {
+   "Elena Medina López": {
+    "sales": 11471448,
+    "returns": 92881,
+    "net": 11378567,
+    "base": 297196,
+    "tiers": 16893,
+    "bonus": 60000,
+    "total": 374089
+   },
+   "Laura Ramírez Ramírez": {
+    "sales": 13980118,
+    "returns": 369062,
+    "net": 13611056,
+    "base": 335073,
+    "tiers": 28055,
+    "bonus": 60000,
+    "total": 423128
+   },
+   "Carlos Hernández Medina": {
+    "sales": 13720674,
+    "returns": 29624,
+    "net": 13691050,
+    "base": 319266,
+    "tiers": 28455,
+    "bonus": 60000,
+    "total": 407721
+   },
+   "Hugo García Hernández": {
+    "sales": 7516895,
+    "returns": 8297,
+    "net": 7508598,
+    "base": 164287,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 164287
+   },
+   "María Sánchez Ramírez": {
+    "sales": 9187509,
+    "returns": 282267,
+    "net": 8905242,
+    "base": 217832,
+    "tiers": 4526,
+    "bonus": 0,
+    "total": 222358
+   },
+   "Daniela Mendoza Hernández": {
+    "sales": 9321779,
+    "returns": 282259,
+    "net": 9039520,
+    "base": 212041,
+    "tiers": 5198,
+    "bonus": 0,
+    "total": 217239
+   },
+   "Iván Cruz Ramírez": {
+    "sales": 6025087,
+    "returns": 69040,
+    "net": 5956047,
+    "base": 174408,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 174408
+   },
+   "Iván Sánchez Aguilar": {
+    "sales": 5664927,
+    "returns": 0,
+    "net": 5664927,
+    "base": 129427,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 129427
+   },
+   "Paola Ruiz Torres": {
+    "sales": 3054933,
+    "returns": 5097,
+    "net": 3049836,
+    "base": 81199,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 81199
+   },
+   "Ana Guzmán Romero": {
+    "sales": 5889551,
+    "returns": 10801,
+    "net": 5878750,
+    "base": 134262,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 134262
+   },
+   "Iván Martínez Ruiz": {
+    "sales": 10324322,
+    "returns": 90128,
+    "net": 10234194,
+    "base": 239160,
+    "tiers": 11171,
+    "bonus": 60000,
+    "total": 310331
+   },
+   "Jorge Aguilar Cruz": {
+    "sales": 2425623,
+    "returns": 0,
+    "net": 2425623,
+    "base": 59424,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 59424
+   }
+  },
+  "2026-06": {
+   "Elena Medina López": {
+    "sales": 19867196,
+    "returns": 210981,
+    "net": 19656215,
+    "base": 481394,
+    "tiers": 86562,
+    "bonus": 180000,
+    "total": 747956
+   },
+   "Carlos Hernández Medina": {
+    "sales": 12235100,
+    "returns": 125216,
+    "net": 12109884,
+    "base": 286394,
+    "tiers": 20549,
+    "bonus": 60000,
+    "total": 366943
+   },
+   "Laura Ramírez Ramírez": {
+    "sales": 17286862,
+    "returns": 286725,
+    "net": 17000137,
+    "base": 422634,
+    "tiers": 60001,
+    "bonus": 60000,
+    "total": 542635
+   },
+   "Iván Martínez Ruiz": {
+    "sales": 10710490,
+    "returns": 240173,
+    "net": 10470317,
+    "base": 284704,
+    "tiers": 12352,
+    "bonus": 60000,
+    "total": 357056
+   },
+   "María Sánchez Ramírez": {
+    "sales": 9902074,
+    "returns": 458537,
+    "net": 9443537,
+    "base": 230346,
+    "tiers": 7218,
+    "bonus": 0,
+    "total": 237564
+   },
+   "Daniela Mendoza Hernández": {
+    "sales": 9087719,
+    "returns": 560984,
+    "net": 8526735,
+    "base": 203641,
+    "tiers": 2634,
+    "bonus": 0,
+    "total": 206275
+   },
+   "Paola Ruiz Torres": {
+    "sales": 5377449,
+    "returns": 0,
+    "net": 5377449,
+    "base": 121537,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 121537
+   },
+   "Jorge Aguilar Cruz": {
+    "sales": 6048387,
+    "returns": 0,
+    "net": 6048387,
+    "base": 132696,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 132696
+   },
+   "Iván Cruz Ramírez": {
+    "sales": 4584476,
+    "returns": 0,
+    "net": 4584476,
+    "base": 104112,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 104112
+   },
+   "Iván Sánchez Aguilar": {
+    "sales": 5739378,
+    "returns": 375709,
+    "net": 5363669,
+    "base": 111831,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 111831
+   },
+   "Hugo García Hernández": {
+    "sales": 8437982,
+    "returns": 138819,
+    "net": 8299163,
+    "base": 208637,
+    "tiers": 1496,
+    "bonus": 0,
+    "total": 210133
+   },
+   "Ana Guzmán Romero": {
+    "sales": 6558852,
+    "returns": 0,
+    "net": 6558852,
+    "base": 179125,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 179125
+   }
+  },
+  "2026-07": {
+   "Carlos Hernández Medina": {
+    "sales": 12134136,
+    "returns": 26719,
+    "net": 12107417,
+    "base": 314730,
+    "tiers": 20537,
+    "bonus": 60000,
+    "total": 395267
+   },
+   "Elena Medina López": {
+    "sales": 16246058,
+    "returns": 381060,
+    "net": 15864998,
+    "base": 390777,
+    "tiers": 48650,
+    "bonus": 60000,
+    "total": 499427
+   },
+   "Laura Ramírez Ramírez": {
+    "sales": 12357542,
+    "returns": 321003,
+    "net": 12036539,
+    "base": 272052,
+    "tiers": 20183,
+    "bonus": 60000,
+    "total": 352235
+   },
+   "María Sánchez Ramírez": {
+    "sales": 7443472,
+    "returns": 163183,
+    "net": 7280289,
+    "base": 196905,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 196905
+   },
+   "Iván Sánchez Aguilar": {
+    "sales": 7367756,
+    "returns": 0,
+    "net": 7367756,
+    "base": 173589,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 173589
+   },
+   "Iván Cruz Ramírez": {
+    "sales": 6957013,
+    "returns": 112148,
+    "net": 6844865,
+    "base": 160483,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 160483
+   },
+   "Ana Guzmán Romero": {
+    "sales": 2086760,
+    "returns": 0,
+    "net": 2086760,
+    "base": 55384,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 55384
+   },
+   "Iván Martínez Ruiz": {
+    "sales": 6724612,
+    "returns": 54452,
+    "net": 6670160,
+    "base": 163840,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 163840
+   },
+   "Hugo García Hernández": {
+    "sales": 9868471,
+    "returns": 32281,
+    "net": 9836190,
+    "base": 232842,
+    "tiers": 9181,
+    "bonus": 0,
+    "total": 242023
+   },
+   "Daniela Mendoza Hernández": {
+    "sales": 8150986,
+    "returns": 51856,
+    "net": 8099130,
+    "base": 194698,
+    "tiers": 496,
+    "bonus": 0,
+    "total": 195194
+   },
+   "Paola Ruiz Torres": {
+    "sales": 2891954,
+    "returns": 0,
+    "net": 2891954,
+    "base": 62731,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 62731
+   },
+   "Jorge Aguilar Cruz": {
+    "sales": 5265605,
+    "returns": 27065,
+    "net": 5238540,
+    "base": 133863,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 133863
+   }
+  },
+  "2026-08": {
+   "Elena Medina López": {
+    "sales": 13980265,
+    "returns": 272545,
+    "net": 13707720,
+    "base": 335657,
+    "tiers": 28539,
+    "bonus": 60000,
+    "total": 424196
+   },
+   "Laura Ramírez Ramírez": {
+    "sales": 18019621,
+    "returns": 0,
+    "net": 18019621,
+    "base": 462561,
+    "tiers": 70196,
+    "bonus": 180000,
+    "total": 712757
+   },
+   "Iván Martínez Ruiz": {
+    "sales": 8327274,
+    "returns": 0,
+    "net": 8327274,
+    "base": 232912,
+    "tiers": 1636,
+    "bonus": 0,
+    "total": 234548
+   },
+   "Iván Cruz Ramírez": {
+    "sales": 11969797,
+    "returns": 88728,
+    "net": 11881069,
+    "base": 322132,
+    "tiers": 19405,
+    "bonus": 60000,
+    "total": 401537
+   },
+   "Iván Sánchez Aguilar": {
+    "sales": 7173123,
+    "returns": 0,
+    "net": 7173123,
+    "base": 171922,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 171922
+   },
+   "Ana Guzmán Romero": {
+    "sales": 4954165,
+    "returns": 308989,
+    "net": 4645176,
+    "base": 103931,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 103931
+   },
+   "Jorge Aguilar Cruz": {
+    "sales": 6075163,
+    "returns": 0,
+    "net": 6075163,
+    "base": 168296,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 168296
+   },
+   "Paola Ruiz Torres": {
+    "sales": 2085265,
+    "returns": 41632,
+    "net": 2043633,
+    "base": 50828,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 50828
+   },
+   "María Sánchez Ramírez": {
+    "sales": 15020652,
+    "returns": 171810,
+    "net": 14848842,
+    "base": 355895,
+    "tiers": 38488,
+    "bonus": 60000,
+    "total": 454383
+   },
+   "Daniela Mendoza Hernández": {
+    "sales": 9035373,
+    "returns": 4666,
+    "net": 9030707,
+    "base": 220184,
+    "tiers": 5154,
+    "bonus": 0,
+    "total": 225338
+   },
+   "Carlos Hernández Medina": {
+    "sales": 19442674,
+    "returns": 220662,
+    "net": 19222012,
+    "base": 474791,
+    "tiers": 82220,
+    "bonus": 180000,
+    "total": 737011
+   },
+   "Hugo García Hernández": {
+    "sales": 12036076,
+    "returns": 115570,
+    "net": 11920506,
+    "base": 278849,
+    "tiers": 19603,
+    "bonus": 60000,
+    "total": 358452
+   }
+  },
+  "2026-09": {
+   "Elena Medina López": {
+    "sales": 11753961,
+    "returns": 275075,
+    "net": 11478886,
+    "base": 269018,
+    "tiers": 17394,
+    "bonus": 60000,
+    "total": 346412
+   },
+   "Carlos Hernández Medina": {
+    "sales": 15409619,
+    "returns": 210353,
+    "net": 15199266,
+    "base": 408643,
+    "tiers": 41993,
+    "bonus": 60000,
+    "total": 510636
+   },
+   "Laura Ramírez Ramírez": {
+    "sales": 12355560,
+    "returns": 121720,
+    "net": 12233840,
+    "base": 287600,
+    "tiers": 21169,
+    "bonus": 60000,
+    "total": 368769
+   },
+   "Iván Martínez Ruiz": {
+    "sales": 11556870,
+    "returns": 155344,
+    "net": 11401526,
+    "base": 282096,
+    "tiers": 17008,
+    "bonus": 60000,
+    "total": 359104
+   },
+   "María Sánchez Ramírez": {
+    "sales": 9156664,
+    "returns": 36768,
+    "net": 9119896,
+    "base": 211615,
+    "tiers": 5599,
+    "bonus": 0,
+    "total": 217214
+   },
+   "Iván Cruz Ramírez": {
+    "sales": 5839989,
+    "returns": 368435,
+    "net": 5471554,
+    "base": 123371,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 123371
+   },
+   "Paola Ruiz Torres": {
+    "sales": 8965142,
+    "returns": 0,
+    "net": 8965142,
+    "base": 237187,
+    "tiers": 4826,
+    "bonus": 0,
+    "total": 242013
+   },
+   "Ana Guzmán Romero": {
+    "sales": 4440918,
+    "returns": 77401,
+    "net": 4363517,
+    "base": 112772,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 112772
+   },
+   "Jorge Aguilar Cruz": {
+    "sales": 6189427,
+    "returns": 33273,
+    "net": 6156154,
+    "base": 155753,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 155753
+   },
+   "Daniela Mendoza Hernández": {
+    "sales": 7885447,
+    "returns": 55962,
+    "net": 7829485,
+    "base": 185972,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 185972
+   },
+   "Iván Sánchez Aguilar": {
+    "sales": 8471046,
+    "returns": 332115,
+    "net": 8138931,
+    "base": 213686,
+    "tiers": 695,
+    "bonus": 0,
+    "total": 214381
+   },
+   "Hugo García Hernández": {
+    "sales": 9138316,
+    "returns": 89037,
+    "net": 9049279,
+    "base": 243461,
+    "tiers": 5246,
+    "bonus": 0,
+    "total": 248707
+   }
+  },
+  "2026-10": {
+   "Carlos Hernández Medina": {
+    "sales": 16538619,
+    "returns": 54624,
+    "net": 16483995,
+    "base": 408442,
+    "tiers": 54840,
+    "bonus": 60000,
+    "total": 523282
+   },
+   "Laura Ramírez Ramírez": {
+    "sales": 15447421,
+    "returns": 54686,
+    "net": 15392735,
+    "base": 350846,
+    "tiers": 43927,
+    "bonus": 60000,
+    "total": 454773
+   },
+   "Iván Cruz Ramírez": {
+    "sales": 7873347,
+    "returns": 95612,
+    "net": 7777735,
+    "base": 190303,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 190303
+   },
+   "Iván Sánchez Aguilar": {
+    "sales": 6840717,
+    "returns": 0,
+    "net": 6840717,
+    "base": 167571,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 167571
+   },
+   "Daniela Mendoza Hernández": {
+    "sales": 7578311,
+    "returns": 154087,
+    "net": 7424224,
+    "base": 196018,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 196018
+   },
+   "Jorge Aguilar Cruz": {
+    "sales": 6139310,
+    "returns": 62992,
+    "net": 6076318,
+    "base": 153821,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 153821
+   },
+   "Elena Medina López": {
+    "sales": 19954791,
+    "returns": 471748,
+    "net": 19483043,
+    "base": 479406,
+    "tiers": 84830,
+    "bonus": 180000,
+    "total": 744236
+   },
+   "Hugo García Hernández": {
+    "sales": 9329798,
+    "returns": 340331,
+    "net": 8989467,
+    "base": 221521,
+    "tiers": 4947,
+    "bonus": 0,
+    "total": 226468
+   },
+   "María Sánchez Ramírez": {
+    "sales": 10498184,
+    "returns": 245104,
+    "net": 10253080,
+    "base": 257728,
+    "tiers": 11265,
+    "bonus": 60000,
+    "total": 328993
+   },
+   "Ana Guzmán Romero": {
+    "sales": 3202168,
+    "returns": 229951,
+    "net": 2972217,
+    "base": 62867,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 62867
+   },
+   "Paola Ruiz Torres": {
+    "sales": 4241726,
+    "returns": 324515,
+    "net": 3917211,
+    "base": 99682,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 99682
+   },
+   "Iván Martínez Ruiz": {
+    "sales": 9703952,
+    "returns": 0,
+    "net": 9703952,
+    "base": 269689,
+    "tiers": 8520,
+    "bonus": 0,
+    "total": 278209
+   }
+  },
+  "2026-11": {
+   "Laura Ramírez Ramírez": {
+    "sales": 8288827,
+    "returns": 0,
+    "net": 8288827,
+    "base": 220343,
+    "tiers": 1444,
+    "bonus": 0,
+    "total": 221787
+   },
+   "María Sánchez Ramírez": {
+    "sales": 5310718,
+    "returns": 0,
+    "net": 5310718,
+    "base": 136103,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 136103
+   },
+   "Iván Cruz Ramírez": {
+    "sales": 3532564,
+    "returns": 114968,
+    "net": 3417596,
+    "base": 72963,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 72963
+   },
+   "Paola Ruiz Torres": {
+    "sales": 4694829,
+    "returns": 7068,
+    "net": 4687761,
+    "base": 104932,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 104932
+   },
+   "Carlos Hernández Medina": {
+    "sales": 4872641,
+    "returns": 464909,
+    "net": 4407732,
+    "base": 97331,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 97331
+   },
+   "Elena Medina López": {
+    "sales": 6929426,
+    "returns": 157871,
+    "net": 6771555,
+    "base": 151051,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 151051
+   },
+   "Iván Martínez Ruiz": {
+    "sales": 6896704,
+    "returns": 385964,
+    "net": 6510740,
+    "base": 156376,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 156376
+   },
+   "Daniela Mendoza Hernández": {
+    "sales": 2069577,
+    "returns": 0,
+    "net": 2069577,
+    "base": 47273,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 47273
+   },
+   "Jorge Aguilar Cruz": {
+    "sales": 2847304,
+    "returns": 0,
+    "net": 2847304,
+    "base": 60941,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 60941
+   },
+   "Ana Guzmán Romero": {
+    "sales": 1772314,
+    "returns": 0,
+    "net": 1772314,
+    "base": 48335,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 48335
+   },
+   "Iván Sánchez Aguilar": {
+    "sales": 4904065,
+    "returns": 0,
+    "net": 4904065,
+    "base": 129156,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 129156
+   },
+   "Hugo García Hernández": {
+    "sales": 4035344,
+    "returns": 0,
+    "net": 4035344,
+    "base": 108906,
+    "tiers": 0,
+    "bonus": 0,
+    "total": 108906
+   }
+  }
+ },
+ "unassigned": {
+  "2025-11": 124200,
+  "2026-01": 90240,
+  "2026-05": 93270
+ }
+}

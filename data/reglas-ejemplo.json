@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "nombre": "Reglas de ejemplo (datos inventados)",
+  "devoluciones": {
+    "mes": "devolucion",
+    "piso": true
+  },
+  "categorias": {
+    "Abarrotes": 0.015,
+    "Bebidas": 0.02,
+    "Limpieza": 0.025,
+    "Papelería": 0.03,
+    "Ferretería": 0.04
+  },
+  "escalones": [
+    {
+      "desde": 80000,
+      "extra": 0.005
+    },
+    {
+      "desde": 140000,
+      "extra": 0.01
+    }
+  ],
+  "bonos": [
+    {
+      "desde": 100000,
+      "monto": 600
+    },
+    {
+      "desde": 180000,
+      "monto": 1800
+    }
+  ]
+}
